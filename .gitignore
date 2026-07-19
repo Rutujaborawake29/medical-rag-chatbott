@@ -1,0 +1,103 @@
+# ======================
+# Python
+# ======================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+
+# ======================
+# Environment Variables
+# ======================
+
+.env
+.env.*
+
+
+# ======================
+# Logs
+# ======================
+
+logs/
+*.log
+
+
+# ======================
+# Jupyter Notebook
+# ======================
+
+.ipynb_checkpoints/
+
+
+# ======================
+# IDE Files
+# ======================
+
+.vscode/
+.idea/
+
+
+# ======================
+# OS Files
+# ======================
+
+.DS_Store
+Thumbs.db
+
+
+# ======================
+# Testing
+# ======================
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+
+# ======================
+# AI / ML Files
+# ======================
+
+# Model weights
+*.bin
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# HuggingFace cache
+.cache/
+huggingface/
+
+
+# ======================
+# Vector Databases
+# ======================
+
+# FAISS
+faiss_index/
+*.faiss
+*.pkl
+
+
+# ======================
+# Uploaded Files
+# ======================
+
+uploads/
+data/
+
+
+# ======================
+# Temporary Files
+# ======================
+
+temp/
+tmp/
+*.tmp
